@@ -1,0 +1,111 @@
+/**
+ * uni-app内置的常用样式变量
+ */
+
+/* 行为相关颜色 */
+$uni-color-primary: #007aff;
+$uni-color-success: #4cd964;
+$uni-color-warning: #f0ad4e;
+$uni-color-error: #dd524d;
+
+/* 文字基本颜色 */
+$uni-text-color:#333;//基本色
+$uni-text-color-inverse:#fff;//反色
+$uni-text-color-grey:#999;//辅助灰色，如加载更多的提示信息
+$uni-text-color-placeholder: #808080;
+$uni-text-color-disable:#c0c0c0;
+
+/* 背景颜色 */
+$uni-bg-color:#ffffff;
+$uni-bg-color-grey:#f8f8f8;
+$uni-bg-color-hover:#f1f1f1;//点击状态颜色
+$uni-bg-color-mask:rgba(0, 0, 0, 0.4);//遮罩颜色
+
+/* 边框颜色 */
+$uni-border-color:#e5e5e5;
+
+/* 尺寸变量 */
+
+/* 文字尺寸 */
+$uni-font-size-sm:12px;
+$uni-font-size-base:14px;
+$uni-font-size-lg:16px;
+
+/* 图片尺寸 */
+$uni-img-size-sm:20px;
+$uni-img-size-base:26px;
+$uni-img-size-lg:40px;
+
+/* Border Radius */
+$uni-border-radius-sm: 2px;
+$uni-border-radius-base: 3px;
+$uni-border-radius-lg: 6px;
+$uni-border-radius-circle: 50%;
+
+/* 水平间距 */
+$uni-spacing-row-sm: 5px;
+$uni-spacing-row-base: 10px;
+$uni-spacing-row-lg: 15px;
+
+/* 垂直间距 */
+$uni-spacing-col-sm: 4px;
+$uni-spacing-col-base: 8px;
+$uni-spacing-col-lg: 12px;
+
+/* 透明度 */
+$uni-opacity-disabled: 0.3; // 组件禁用态的透明度
+
+/* 文章场景相关 */
+$uni-color-title: #2C405A; // 文章标题颜色
+$uni-font-size-title:20px;
+$uni-color-subtitle: #555555; // 二级标题颜色
+$uni-font-size-subtitle:26px;
+$uni-color-paragraph: #3F536E; // 文章段落颜色
+$uni-font-size-paragraph:15px;
+
+/* ===================================================================
+ * 酒店PMS 移动主题 —— 与 PC Web 端「高级科技感」设计语言保持一致
+ * 设计令牌（single source of truth），uni.scss 自动注入每个 <style lang="scss">
+ * =================================================================== */
+$pms-page-bg: #eef2f8; // 页面浅底
+$pms-hero-glow: radial-gradient(420rpx 420rpx at 88% -30%, rgba(37,99,235,.55), transparent 70%),
+                radial-gradient(360rpx 360rpx at 26% 140%, rgba(124,58,237,.42), transparent 70%);
+$pms-hero-bg: linear-gradient(120deg, #0b1734 0%, #14275c 45%, #2a1b5e 100%); // 深色海军蓝 hero
+$pms-accent: linear-gradient(180deg, #38bdf8, #6366f1); // 主渐变（竖：强调条/边）
+$pms-accent-h: linear-gradient(92deg, #38bdf8, #6366f1); // 主渐变（横：按钮）
+
+/* 语义色 */
+$pms-sky: #38bdf8;
+$pms-indigo: #6366f1;
+$pms-green: #34d399;
+$pms-orange: #fb923c;
+$pms-purple: #a78bfa;
+$pms-red: #f43f5e;
+
+/* hero 文字 */
+$pms-hero-title: #f0f7ff;
+$pms-hero-sub: #9fb6de;
+$pms-hero-chip-bg: rgba(56,189,248,.1);
+$pms-hero-chip-bd: rgba(56,189,248,.35);
+$pms-hero-chip-tx: #a5d8ff;
+
+/* 卡片 / 文字（浅色区） */
+$pms-card-bg: #ffffff;
+$pms-card-bd: rgba(96,165,250,.18);
+$pms-card-shadow: 0 8rpx 24rpx rgba(15,40,90,.08);
+$pms-text-main: #1e293b;
+$pms-text-sub: #64748b;
+$pms-text-mute: #94a3b8;
+
+/* 图标渐变（对齐 PC e-* 令牌） */
+$pms-ico-blue: linear-gradient(135deg, #38bdf8, #2563eb);
+$pms-ico-cyan: linear-gradient(135deg, #22d3ee, #0891b2);
+$pms-ico-green: linear-gradient(135deg, #34d399, #059669);
+$pms-ico-purple: linear-gradient(135deg, #a78bfa, #7c3aed);
+$pms-ico-orange: linear-gradient(135deg, #fbbf24, #ea580c);
+$pms-ico-indigo: linear-gradient(135deg, #818cf8, #4f46e5);
+$pms-ico-red: linear-gradient(135deg, #fb7185, #e11d48);
+/* 条形填充 */
+$pms-fill-a: linear-gradient(90deg, #38bdf8, #6366f1);
+$pms-fill-b: linear-gradient(90deg, #a78bfa, #7c3aed);
+$pms-fill-c: linear-gradient(90deg, #34d399, #059669);
